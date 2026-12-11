@@ -59,7 +59,10 @@ export function Footer() {
 
         <div className="mt-14 pt-6 border-t border-background/20 flex flex-col sm:flex-row justify-between gap-2 text-sm text-background/60">
           <p>© {currentYear} Swecircle. All rights reserved.</p>
-          <p>Organisationsnummer 802554-2773</p>
+          <p>
+            Swecircle (tidigare Rackis för barn), ideell förening, org.nr 802554-2773,{" "}
+            <a href="mailto:uppsala@swecircle.com" className="hover:underline underline-offset-4">uppsala@swecircle.com</a>
+          </p>
         </div>
       </div>
     </footer>
